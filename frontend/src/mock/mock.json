@@ -1,0 +1,52 @@
+{
+  "status": "success",
+  "video": {
+    "duration": 42.0,
+    "fps": 30,
+    "total_frames": 1260,
+    "analyzed_frames": 210,
+    "good_frame_ratio": 0.82
+  },
+  "calibration": {
+    "used": true,
+    "corners": [[92, 55], [628, 55], [628, 350], [92, 350]]
+  },
+  "players": {
+    "p1": { "name": "Player 1", "score": 12 },
+    "p2": { "name": "Player 2", "score": 7 }
+  },
+  "summary": {
+    "max_break": 8,
+    "fouls": 1,
+    "total_shots": 14,
+    "total_pots": 6
+  },
+  "shots": [
+    { "id": 1, "time": 3.2, "frame": 96, "player": "p1", "potted": "red", "points": 1, "foul": false, "confidence": "high" },
+    { "id": 2, "time": 6.4, "frame": 192, "player": "p1", "potted": "red", "points": 1, "foul": false, "confidence": "high" },
+    { "id": 3, "time": 9.8, "frame": 294, "player": "p1", "potted": "yellow", "points": 2, "foul": false, "confidence": "medium" },
+    { "id": 4, "time": 13.1, "frame": 393, "player": "p2", "potted": "blue", "points": 5, "foul": false, "confidence": "high" },
+    { "id": 5, "time": 16.7, "frame": 501, "player": "p2", "potted": "none", "points": 0, "foul": true, "confidence": "low" },
+    { "id": 6, "time": 19.3, "frame": 579, "player": "p1", "potted": "pink", "points": 6, "foul": false, "confidence": "medium" },
+    { "id": 7, "time": 22.6, "frame": 678, "player": "p1", "potted": "red", "points": 1, "foul": false, "confidence": "high" },
+    { "id": 8, "time": 25.2, "frame": 756, "player": "p1", "potted": "none", "points": 0, "foul": false, "confidence": "high" },
+    { "id": 9, "time": 27.9, "frame": 837, "player": "p2", "potted": "brown", "points": 4, "foul": false, "confidence": "medium" },
+    { "id": 10, "time": 30.5, "frame": 915, "player": "p2", "potted": "green", "points": 3, "foul": false, "confidence": "high" },
+    { "id": 11, "time": 33.1, "frame": 993, "player": "p1", "potted": "red", "points": 1, "foul": false, "confidence": "high" },
+    { "id": 12, "time": 35.6, "frame": 1068, "player": "p2", "potted": "red", "points": 1, "foul": false, "confidence": "medium" },
+    { "id": 13, "time": 38.2, "frame": 1146, "player": "p2", "potted": "none", "points": 0, "foul": false, "confidence": "high" },
+    { "id": 14, "time": 40.7, "frame": 1221, "player": "p1", "potted": "none", "points": 0, "foul": false, "confidence": "high" }
+  ],
+  "ball_positions": [
+    { "t": 0.0, "balls": [{ "color": "white", "x": 0.24, "y": 0.68 }, { "color": "red", "x": 0.52, "y": 0.48 }, { "color": "yellow", "x": 0.73, "y": 0.24 }, { "color": "blue", "x": 0.46, "y": 0.29 }] },
+    { "t": 3.2, "balls": [{ "color": "white", "x": 0.31, "y": 0.61 }, { "color": "red", "x": 0.49, "y": 0.46 }, { "color": "yellow", "x": 0.73, "y": 0.24 }, { "color": "blue", "x": 0.46, "y": 0.29 }] },
+    { "t": 10.0, "balls": [{ "color": "white", "x": 0.38, "y": 0.54 }, { "color": "yellow", "x": 0.72, "y": 0.25 }, { "color": "blue", "x": 0.47, "y": 0.30 }, { "color": "pink", "x": 0.50, "y": 0.35 }] },
+    { "t": 20.0, "balls": [{ "color": "white", "x": 0.28, "y": 0.65 }, { "color": "blue", "x": 0.46, "y": 0.31 }, { "color": "pink", "x": 0.51, "y": 0.34 }, { "color": "brown", "x": 0.44, "y": 0.62 }] },
+    { "t": 30.0, "balls": [{ "color": "white", "x": 0.42, "y": 0.58 }, { "color": "blue", "x": 0.47, "y": 0.32 }, { "color": "green", "x": 0.66, "y": 0.64 }, { "color": "red", "x": 0.54, "y": 0.47 }] },
+    { "t": 42.0, "balls": [{ "color": "white", "x": 0.35, "y": 0.57 }, { "color": "blue", "x": 0.47, "y": 0.32 }, { "color": "black", "x": 0.52, "y": 0.21 }] }
+  ],
+  "limitations": [
+    "Cue ball identity may be uncertain in side-camera clips",
+    "Mock data is used until the CV and API phases are connected"
+  ]
+}

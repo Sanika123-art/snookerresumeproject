@@ -1,0 +1,10 @@
+{
+  "name": "snooker-video-analysis",
+  "private": true,
+  "scripts": {
+    "dev:api": "npm --prefix api run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:frontend": "npm --prefix frontend run build",
+    "test:cv": "python -m pytest tests -v"
+  }
+}

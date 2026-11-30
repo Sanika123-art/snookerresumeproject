@@ -1,0 +1,11 @@
+[
+  {
+    "file": "relative/path/to/clip.mp4",
+    "real_pots": null,
+    "real_fouls": null,
+    "final_score": {
+      "p1": null,
+      "p2": null
+    }
+  }
+]

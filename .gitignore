@@ -1,0 +1,17 @@
+node_modules/
+.env
+.env.local
+api/uploads/*
+!api/uploads/.gitkeep
+frontend/*.mp4
+*.mp4
+*.mov
+*.avi
+!test_clips/functional_demo.avi
+!test_clips/functional_demo_perspective.avi
+*.webm
+__pycache__/
+*.py[cod]
+.pytest_cache/
+evaluation/results.json
+evaluation/results.md
